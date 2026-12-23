@@ -22,6 +22,14 @@ This project explores Amazon's Top 50 bestselling books from 2009 to 2019 to dis
 - Authors with the most books
 - Average ratings by author
 - Book prices over the years
+  
+## 🔍 Key Findings
+
+- Non-Fiction books: 310
+- Fiction books: 240
+- Average Fiction book price: $10.85
+- Average Non-Fiction book price: $14.84
+- Analysis covers 11 years (2009–2019).
 
 ## 📁 Project Files
 - `main.py` – Python analysis code
